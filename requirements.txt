@@ -1,0 +1,16 @@
+# Voice Notes — Python Dependencies
+# Install all at once with:
+#   pip install -r requirements.txt
+
+# ── Core (required) ───────────────────────────
+SpeechRecognition>=3.10.0    # main speech recognition library
+pyaudio>=0.2.13              # microphone access
+
+# ── Whisper offline transcription (optional) ──
+# openai-whisper>=20231117   # AI-powered offline recognition
+# sounddevice>=0.4.6         # mic recording for whisper
+# scipy>=1.11.0              # audio file writing
+
+# ── Notes ─────────────────────────────────────
+# tkinter is built into Python — no install needed
+# threading, os, datetime — all built-in Python modules
